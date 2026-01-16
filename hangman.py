@@ -54,6 +54,6 @@ while attempts > 0:
         print("\n Congratulations! You guessed the word!")
         break
 
-# If attempts are finished
+# If attempts are finished\\
 if attempts == 0:
     print("\n Game Over! The word was:", secret_word)
